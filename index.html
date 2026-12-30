@@ -247,8 +247,8 @@ header,main,footer,section{width:100%;max-width:100%;box-sizing:border-box}
 
 <footer>
   <div class="wrap foot">
-    <span>© 2026 Febin Abraham</span>
-    <span>Navy · White · Gold</span>
+    <span>© 2026 Febin Abraham · Executive Assistant &amp; Administrative Operations</span>
+    <a href="#" style="color:var(--gold);font-weight:600">Back to top ↑</a>
   </div>
 </footer>
 
@@ -257,7 +257,7 @@ header,main,footer,section{width:100%;max-width:100%;box-sizing:border-box}
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
   document.body.classList.add('js-motion');
-  const items = document.querySelectorAll('.head,.about,.timeline .role,.skill,.project,.contact-card,.skills-groups .card');
+  const items = document.querySelectorAll('.head,.about,.timeline .role,.project,.contact-card,.skills-groups .card');
   items.forEach(el => el.classList.add('reveal'));
   if (!('IntersectionObserver' in window)) {
     items.forEach(el => el.classList.add('is-visible'));
@@ -274,5 +274,6 @@ header,main,footer,section{width:100%;max-width:100%;box-sizing:border-box}
   items.forEach(el => observer.observe(el));
 })();
 </script>
+
 </body>
 </html>
