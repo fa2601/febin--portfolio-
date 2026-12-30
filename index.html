@@ -33,6 +33,16 @@ footer{background:#071426;color:#aeb9c8;padding:22px 0;font-size:.85rem;letter-s
 .js-motion .reveal.is-visible{opacity:1;transform:translateY(0)}
 .role:nth-child(2),.project:nth-child(2){transition-delay:.1s}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero h1,.hero p,.hero .actions,.monogram{animation:none!important}.js-motion .reveal{opacity:1;transform:none;transition:none}}
+
+/* Full-width mobile viewport safeguard */
+html,body{width:100%;max-width:100%;min-width:0}
+body{overflow-x:hidden}
+header,main,footer,section{width:100%;max-width:100%;box-sizing:border-box}
+@media(max-width:900px){
+  header,main,footer,section,.hero{width:100vw;max-width:100vw}
+  .wrap{width:90%;max-width:1100px;margin-left:auto;margin-right:auto}
+  .hero-grid{width:100%}
+}
 </style>
 </head>
 <body>
