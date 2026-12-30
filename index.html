@@ -29,7 +29,17 @@ section{padding:74px 0;scroll-margin-top:78px}.head{margin-bottom:32px;position:
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{min-height:220px}.project p{margin:8px 0 14px}.tag{font-size:.72rem;color:#8c6a2e;background:#f6f0e4;padding:5px 9px;border-radius:3px}.project a{color:#987237;font-weight:800;font-size:.9rem}.project a:hover{text-decoration:underline;text-underline-offset:4px}
 .contact{background:radial-gradient(circle at 90% 10%,#25466d 0,transparent 34%),#0b1b33;color:white}.contact .head h2{color:white}.contact .head p{color:#c4cfdd}.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.contact-card{padding:21px;border:1px solid #ffffff30;border-radius:7px;overflow-wrap:anywhere;background:#ffffff08;transition:border-color .2s ease,transform .2s ease}.contact-card:hover{border-color:var(--gold);transform:translateY(-3px)}.contact-card small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}.contact-card a{color:#e8eef6}
 footer{background:#071426;color:#aeb9c8;padding:22px 0;font-size:.85rem;letter-spacing:.02em}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:720px){.links{display:none}.hero{padding:65px 0;min-height:auto}.hero-grid,.about{grid-template-columns:1fr;gap:32px}.monogram{width:166px;height:166px;grid-row:1}.monogram b{font-size:3rem}.hero h1{font-size:clamp(2.6rem,12vw,3.6rem)}.projects{grid-template-columns:1fr}section{padding:55px 0}nav{height:66px}}
+@media(max-width:720px){
+  nav{height:auto;padding:12px 0;flex-direction:column;gap:8px;align-items:flex-start}
+  .links{display:flex;gap:16px;width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:2px;font-size:.86rem}
+  .hero{padding:60px 0;min-height:auto}
+  .hero-grid,.about{grid-template-columns:1fr;gap:32px}
+  .monogram{width:166px;height:166px;grid-row:1}
+  .monogram b{font-size:3rem}
+  .hero h1{font-size:clamp(2.6rem,12vw,3.6rem)}
+  .projects{grid-template-columns:1fr}
+  section{padding:55px 0;scroll-margin-top:96px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 /* Subtle premium motion */
@@ -39,7 +49,7 @@ footer{background:#071426;color:#aeb9c8;padding:22px 0;font-size:.85rem;letter-s
 .hero h1{animation-delay:.12s}.hero p{animation-delay:.24s}.hero .actions{animation-delay:.36s}
 .monogram{animation:heroFadeUp .9s .2s both,monogramFloat 5s 1.2s ease-in-out infinite}
 .js-motion .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.js-motion .reveal.is-visible{opacity:1;transform:translateY(0)}
+.js-motion .reveal.is-visible{opacity:1;transform:translateY(0);transition:transform .22s ease,box-shadow .22s ease,border-color .2s ease}
 .role:nth-child(2),.project:nth-child(2){transition-delay:.1s}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero h1,.hero p,.hero .actions,.monogram{animation:none!important}.js-motion .reveal{opacity:1;transform:none;transition:none}}
 
