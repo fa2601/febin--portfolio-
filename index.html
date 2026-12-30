@@ -105,6 +105,40 @@ footer{background:#07111f}
 }
 @media(prefers-reduced-motion:reduce){.fact,.card,.contact-card,.hero-grid>div:first-child{transform:none!important}}
 
+/* Print-ready CV: use the browser's Save as PDF option */
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{width:auto!important;max-width:none!important;min-width:0!important;background:#fff!important;color:#17243a!important;overflow:visible!important;font-size:10pt}
+  header,footer,.hero:before,.hero:after{display:none!important}
+  .hero{min-height:0!important;padding:18px 0!important;background:#fff!important;color:#17243a!important}
+  .hero-grid{display:block!important}
+  .hero-grid>div:first-child{padding:0!important;border:0!important;box-shadow:none!important;background:#fff!important;transform:none!important}
+  .hero p{color:#35445a!important}
+  .hero h1{color:#0b1b33!important;font-size:28pt!important;margin:8px 0!important}
+  .hero h1 span{color:#967238!important}
+  .eyebrow,.kicker{color:#967238!important}
+  .profile-photo-wrap{display:none!important}
+  .actions{display:none!important}
+  section:not(.hero){width:auto!important;max-width:none!important;padding:14px 0!important;background:#fff!important;break-inside:auto}
+  .head{margin-bottom:10px!important}
+  .head h2{font-size:16pt!important}
+  .about{grid-template-columns:1.2fr .8fr!important;gap:16px!important}
+  .copy,.role p,.role li,.project p,.skills-groups .card p{color:#27364a!important;font-size:9pt!important}
+  .facts{gap:6px!important}
+  .fact,.card,.role,.contact-card{box-shadow:none!important;transform:none!important;border:1px solid #d7dde5!important;background:#fff!important;break-inside:avoid;padding:10px!important}
+  .timeline{gap:10px!important}
+  .role:before{display:none!important}
+  .timeline{border-left:0!important;padding-left:0!important;margin-left:0!important}
+  .skills-groups{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+  .projects{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+  .contact{background:#fff!important;color:#17243a!important}
+  .contact .head h2,.contact .head p,.contact-card a,.contact-card span{color:#17243a!important}
+  .contact-grid{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+  .contact-card small{color:#967238!important}
+  a{color:#17243a!important;text-decoration:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+}
+
 </style>
 </head>
 <body>
@@ -134,6 +168,7 @@ footer{background:#07111f}
         <div class="actions">
           <a class="btn primary" href="#contact">Get in touch</a>
           <a class="btn outline" href="#experience">View experience</a>
+          <button class="btn primary" type="button" onclick="window.print()" aria-label="Download CV as PDF">Download CV (PDF) ↓</button>
         </div>
       </div>
       <div class="profile-photo-wrap"><img class="profile-photo" src="assets/febin-profile.jpg" alt="Professional profile photo of Febin Abraham" loading="eager"></div>
