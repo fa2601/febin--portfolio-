@@ -61,6 +61,50 @@ header,main,footer,section{width:100%;max-width:100%;box-sizing:border-box}
   .wrap{width:90%;max-width:1100px;margin-left:auto;margin-right:auto}
   .hero-grid{width:100%}
 }
+
+/* Interactive 3D desk redesign — preserves all existing portfolio content */
+body{background:#101a28}
+header{background:#101a28ed;border-bottom:1px solid #c7a56855}
+.brand{letter-spacing:.16em}
+.hero{min-height:650px;overflow:hidden;background:radial-gradient(ellipse at 50% 115%,#b88b4a38 0,transparent 48%),linear-gradient(145deg,#101b2b,#1b2c40 58%,#263c50);perspective:1200px}
+.hero:before{content:"";position:absolute;left:5%;right:5%;bottom:-105px;height:270px;border-radius:28px;background:linear-gradient(145deg,#6d5137,#382b24 55%,#241e1c);border:1px solid #c9a66b55;box-shadow:0 -18px 55px #0005,inset 0 2px 0 #e7c58b44;transform:rotateX(58deg);transform-origin:bottom;pointer-events:none}
+.hero:after{width:460px;height:460px;right:-150px;bottom:-210px;border-color:#d2ad6825;box-shadow:0 0 0 48px #d2ad6808,0 0 0 96px #d2ad6805}
+.hero-grid{position:relative;z-index:1;transform-style:preserve-3d;align-items:center}
+.hero-grid>div:first-child{padding:34px 38px;border:1px solid #d2ad6855;border-radius:15px;background:linear-gradient(145deg,#172a40ed,#0c1b2dec);box-shadow:22px 28px 50px #0006,inset 0 1px 0 #ffffff18;transform:rotateY(3deg) rotateX(1deg);backdrop-filter:blur(8px)}
+.hero h1{font-size:clamp(2.8rem,6vw,4.5rem)}
+.profile-photo-wrap{width:240px;height:240px;border-radius:22px;padding:8px;transform:rotateY(-9deg) rotateX(5deg);border:1px solid #d2ad68;background:linear-gradient(145deg,#d2ad68,#243a52 45%,#0a1728);box-shadow:18px 24px 38px #0007, inset 0 0 0 3px #ffffff12}
+.profile-photo-wrap:after{inset:14px;border-radius:15px}
+.profile-photo{border-radius:12px}
+.btn{border-radius:7px}
+section:not(.hero){position:relative;background:#e9edf2}
+section:not(.hero)>.wrap{position:relative}
+section:not(.hero) .head{padding-left:18px;border-left:3px solid var(--gold)}
+section:not(.hero) .head h2{letter-spacing:-.045em}
+.fact,.card,.contact-card{border-radius:12px;box-shadow:0 8px 0 #d5dbe3,0 18px 34px #10213b16;transform:translateY(0);transition:transform .28s ease,box-shadow .28s ease}
+.fact:hover,.card:hover{transform:translateY(-8px) rotateX(2deg);box-shadow:0 5px 0 #c5ccd5,0 26px 42px #10213b22}
+.fact{background:linear-gradient(145deg,#fff,#f5f2eb);border-top:3px solid var(--gold)}
+.alt{background:#dce3eb!important}
+.timeline{border-left:2px solid #c4a36c;padding-left:28px}
+.role{padding:20px 22px;background:linear-gradient(145deg,#fff,#f7f8fa);border:1px solid #e1e5eb;border-radius:12px;box-shadow:0 6px 0 #cbd2db,0 16px 30px #10213b10}
+.role:before{left:-37px;box-shadow:0 0 0 5px #dce3eb}
+.skills-groups .card{min-height:180px;border-top:4px solid var(--gold);background:linear-gradient(145deg,#fff,#f1f4f7)}
+.projects .project{position:relative;overflow:hidden;border-top:4px solid #c7a568;background:linear-gradient(145deg,#fff,#f0f3f7)}
+.projects .project:after{content:"";position:absolute;right:-28px;top:-34px;width:110px;height:90px;border:1px solid #c7a56855;border-radius:12px;transform:rotate(28deg);pointer-events:none}
+.contact{background:radial-gradient(ellipse at 50% 0%,#294765,#0b1b33 70%)!important}
+.contact-card{background:linear-gradient(145deg,#1c3550,#10243b);box-shadow:0 7px 0 #071426,0 18px 34px #0003}
+.contact-card:hover{transform:translateY(-6px);box-shadow:0 3px 0 #071426,0 24px 40px #0004}
+footer{background:#07111f}
+@media(max-width:720px){
+ .hero{padding:48px 0 80px;min-height:auto}
+ .hero-grid>div:first-child{padding:25px 22px;transform:none}
+ .profile-photo-wrap{width:165px;height:165px;border-radius:18px;transform:none}
+ .profile-photo-wrap:after{border-radius:11px}
+ .hero:before{left:-5%;right:-5%;height:190px;bottom:-100px}
+ .role{padding:17px}
+ .fact,.card,.contact-card{box-shadow:0 5px 0 #d5dbe3,0 12px 24px #10213b12}
+}
+@media(prefers-reduced-motion:reduce){.fact,.card,.contact-card,.hero-grid>div:first-child{transform:none!important}}
+
 </style>
 </head>
 <body>
