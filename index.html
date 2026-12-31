@@ -85,7 +85,7 @@ section:not(.hero) .head h2{letter-spacing:-.045em}
 .fact:hover,.card:hover{transform:translateY(-8px) rotateX(2deg);box-shadow:0 5px 0 #c5ccd5,0 26px 42px #10213b22}
 .fact{background:linear-gradient(145deg,#fff,#f5f2eb);border-top:3px solid var(--gold)}
 .alt{background:#dce3eb!important}
-.timeline{border-left:2px solid #c4a36c;padding-left:28px}
+.timeline{position:relative;border-left:0;padding-left:28px}.timeline:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#c4a36c;display:block;pointer-events:none}.timeline .role{position:relative}
 .role{padding:20px 22px;background:linear-gradient(145deg,#fff,#f7f8fa);border:1px solid #e1e5eb;border-radius:12px;box-shadow:0 6px 0 #cbd2db,0 16px 30px #10213b10}
 .role:before{left:-37px;box-shadow:0 0 0 5px #dce3eb}
 .skills-groups .card{min-height:180px;border-top:4px solid var(--gold);background:linear-gradient(145deg,#fff,#f1f4f7)}
